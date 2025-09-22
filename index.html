@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Batalla Minecraft</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <h1>⚔️ Batalla Minecraft: Steve vs Alex 🛡️</h1>
+
+  <div class="turno" id="turno">Turno de: Steve</div>
+
+  <div class="jugador" id="jugador1">
+    <h2>Steve</h2>
+    <p>❤️ Vida: <span id="vida1">100</span></p>
+  </div>
+
+  <div class="jugador" id="jugador2">
+    <h2>Alex</h2>
+    <p>❤️ Vida: <span id="vida2">100</span></p>
+  </div>
+
+  <div class="acciones">
+    <button onclick="accion('atacar')">🗡️ Atacar</button>
+    <button onclick="accion('curar')">🍎 Curar</button>
+    <button onclick="accion('especial')">💥 Ataque Especial</button>
+  </div>
+
+  <div class="log" id="log"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
